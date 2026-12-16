@@ -1,48 +1,215 @@
-PK    ­¶]ÉO°ë   ®     [Content_Types].xml}P½NÃ0Þy
-Ë+ŠBI:ð3Cy€“}I,ì³åsKûö8mé€
-ãÝ÷«¯[í‚[Ìì"õòFµR ™hM½üX¿4÷Rp²à#a/÷Èr5\uë}BULÜË¹”ô 5›°Š	©"cÌJ=ó¤˜O˜Pß¶í6‘
-RiÊâ!‡î	GØø"žwõ},’Ñ³Gâ’ÕKHÉ;¥âzKöWJsJPUyàðì_W‚Ôäï€“î­.“Eñ¹¼B¨,ý³Õ6šM¨Jõ¿Í…žqÁ³~qK9d®“ ¯ÎH G?ýõaîáPK    ­¶]¹Dq°   *  
-   _rels/.relsÏ;Â0àSDÞiZ„P“.©+* ˆ7hJÂ£·' FÛ¿?Ëm÷°3¹aLÆ;MUA'½2N38ÇõHÊÂ)1{‡LÐñU{ÂYä²“&)ˆK¦œÃžÒ$'´"U> +“ÑG+r)£¦AÈ‹ÐH7u½¥ñÝ þa’^1ˆ½j€KÀl?ŽFâÁË«E—œøJYD™ÁÝGEÕ«](oéÇ‹ü	PK    ­¶]Úÿý‹X	  ö&     word/document.xmlÕZÿoÛ6ÿÝ/Ã‹e'k³Íkº
-Ö ×ör	pC´ÄØl$R&©8¾»üï÷øM%Ùq“vèå Û¢ß×Ï#óê×û<CwDHÊÙñÞA<ÚC„%<¥lv¼wyñ·ÁO{H*ÌRœqFŽ÷VDîýúº÷j9NyRæ„)˜/÷æJãáP&s’có‚0xwÃEŽ<ŠÙpÉEZž)a<ŽFGÃS¶÷XNyºÒß…þúÃpË'°v!ˆ$âŽì½þ½!À=Q)‘ãÞ7h€ŠÕ`FX†WDŒoÿ½šÎ~~y0c‡ éòÇÃüÇùj6Ê1ÆÅhô‚½`÷/_~üy¥Žnz=š\(¤VÈäŸ>JÎz7‚ç(%	Íq†Ü‹7ö±šæ×DX¢Ÿ|8›\ž¿EÇè»EÉÕ/Z)´¢µ1ÀžïŽ†VDªáå?ßXÒÞ‡“³ój"ÏÞœ»W§ççïÏ'§ÿº8=w²æ~åG®Q@øöíß×4ðÐx}ö®ÉÇ4O./~_é§§—u6ðX‘ôzI†¥D' $õ^à$#ã‚?¾d`%p,aHMh£1Ž§JÙ$BðæÜ²Havºµ“„—LejM»(Aéàí
-˜ÉeK&;Ø’Ã
-7¸»Ñ9•Š‹Õšz‰³Œ¨I
-ËÚA3š’4™PFÕdI’ÝôÑà»™ú½ƒ8³ZÒúMlÔJžeq¡ƒg$N4S1Ái
-A!CòJ•]œ=ÚTvg¿ÝHiÔþ8Cg‰­„uã á¨ƒ7Òã
-Z­ïJ·Û†ëöm
-ÚyëÊ5Ó7é!ä­êÍIV@"®
-Õ<Er§±ª5…ñ™}äüÁ8Öê2¶aó¨½ÝmQœž*L·=ž*SQÊ¹'‰`
-™rq¸2šS«^0^ËÅîµ"˜‹¾w¢ü×~Á³áÓGôFóF$“ÄU³
-,”Þp‰e‘Q,ú!°È‹}1¬`Eù¾XŠëŠDU
-JäÔó
-Lµ(© “@¶d
-ÔmÌ/}ô—cC±NGýPf)¨Üåñ%TéSãµ"âÕÊY¶BjNPÂA‡8Q¶ 3¤…wT‚…Õœ§^}íX1Ù›Š‚".èŒ2(ÑS2Çw”ƒ¹oI¡´±¿P1‹ršÑ$^
-ªH¥/—˜4ó@YÄ'lµÞ´¦¿!*™ƒ'§roöù)MÔ•q<ø¸n¨ŠÈ‚3IlBg`ŒŠ—dÏˆŠ|è 3À<~RììØ)dü˜*ôàm!y)â
-’öïÐ·NíèÛæ¢¡P¬Á*ýÜ”šqeè>³œà*$/ÔÊðnÆ˜ UÆq:QÄÄµ&‹Çñ”¸È,ÕÍà§®™:c´„uì€“†…±þ-£úýŽý™ò«cÆ^Ùåô
-i^»¡
-å]‡|È}¢ÝøÔ|iÄò<-ú],©jÃ`TJ<… rHô‹5îïR‹³¥>¤È ;MÆök?¨nûè S™B\BL<[n!ÁèF£ÔŠÎ ó4é’´ÂëØ"÷$™@Û.µD±<ÎaO+´¤jŽÞ¿{û‡IP°È8QfS’ñ%5Ç
-I¼’hÎ—(Çl…Õ*ä{ÆRH´’‚ÇŠ² xŽàŽRžeX i¹’1º ÖcTÕ½Óý€aËn— –Nä	§ÙÑ>„« ä¢ãs|št
-áMCädëøÌ78ÊŒ+çö
-an³ßå6> ¿´Ëulu7gÓ–˜ÊÈõ„ˆ
-À·ˆ‘fÒweÞY.£xtàø}IS
-E["­
-Û|Ù%°ÃÿYç"çÖégØ‡†Ÿ½ŠE+;Bö/3ðÝ°ÞÙè#
-:
-z‘ã	 ¸EÔ*šk	]Âkl]wÖ$\Ö¡çi$†²
-@›c‰•ò[Ñoœ",r3B¥PÓ°Ý*Û4h
-£WV
-Ãz)'Oçš¯2}Ç–7	Ùhè!{BïðóK½i¥š´ÚOëWMw»î˜ñ[Ñ®ÕCŠædkGÚû^ó(8ŒÖz}\§~^¡A¼mÐÌC
-£ÞQ²¬ *`ÄÝð©—.p_P©ðbè#§ý/ú¸ÃBMA5J;tfDu1¯ë¡á2ºÙÀÉÆ¯®w]<µÛlÝ‹Ísì"~"4
-QK‚~×ìZÄŒ[Þé÷Ñ©¸ÚÌ®M=t4<7Ý ú(-J"V(2-T†Á•ëóµªûù„†G–Sè-'†¥kŸƒã±m¶Ð
-suN[*¹/ûÍÖwõ0Ž?lÉnÁÉBý˜ÑW¾jUÅ9’s.Ôãµîy9o—Õºöªµ÷²Ù¨iÕ-®Æ0~½ÎÚXÞîÖBjÏÌ(ÛxÂç¤ØJ] £ÉýV
-¡ýJs“U]‚9§­Àju*PÅp¿ÒTÜ!ÕÓðù¼DXèYˆB†³A2Ç”ùS 1:±ìut”  *wÞÓ
-àúœK…ŽFHßR *  bø¸ýûô¤‡*® ñ”—j;{§º8@øVÛ^UèUÜUT‹ÿ×& Œ<+P•(Û"^ >3Ì„Púº€eÕ¾^hÙ™|¿2pY»Xl»0VÝ
-»ðç3.Úc]x±ûòÀ*ßœ_·R‡éÀE¥e^ÈÈi~á•	µåàptíU;1g «ñ¡Aˆ+(g“[²’Ç¢$
-ÜsPCsÏÁÁaFØ,ÕX¸fºç@â.¸ÛpˆÍ¨7°üfÔë½¶½’Ó5«‘=›Nî‹|‡Ûñr}B
-ûÖ_vb_ç‘XÛœõSóÝ?8Û+8{ÛÀ3™Û†ÁÌt†ú^Ž2lRIŽ¤#ý
-Ÿ‚ŸÁkw|B×Ø>Š¢}î­ßÓ¬CK7¯Q]Ê]`¶>³Jõ‘½PR ù3§{_®€‰†§©¹Õyqø$h°”º	Œ6ºGîâèÏÄå»Éòª>¼¡MŸ‘Ôjœ¯ïÏµ]ðYM»R ˆé
-Kw×Gå$œ´ýFð¸u#ØÅ{ ­´âwc¸™e&àßÄEšþùhˆÕÆ~¾¯å ³ÂAûqG$²› 4¿ÕïÂÜá[Ž¸ÍqÇxÖˆ%ÒBod[ˆŸtèõ%¡ÅZóÞŠìÏ
-Á¢~pº
-}U¯ÿÐ{5\ŽÕký)Ìga>í•
-×ÿ±öúPK    ­¶]ÉO°ë   ®             €    [Content_Types].xmlPK    ­¶]¹Dq°   *  
-           €  _rels/.relsPK    ­¶]Úÿý‹X	  ö&             €õ  word/document.xmlPK      ¹   |
-    
+# Dependencies:
+# - py-genlayer:kzybg95x1gn21dw72m7hyg0maaap004n4nx55j9yt6f
+
+import typing
+import json
+from decimal import Decimal
+
+import genlayer as gl
+
+API_URL = "https://open.er-api.com/v6/latest/USD"
+PAIR = "USD/IDR"
+ERROR_EXTERNAL = "[EXTERNAL] "
+ERROR_LLM = "[LLM] "
+ERROR_INTERNAL = "[INTERNAL] "
+ERROR_AUTH = "[AUTH] "
+ERROR_INPUT = "[INPUT] "
+
+
+class AgentOracle:
+    owner: str
+    last_rate: str
+    last_status: str
+    last_error: str
+    last_updated: str
+    update_count: int
+    last_question: str
+    last_answer: str
+    last_answer_status: str
+    answer_count: int
+    answer_history: str
+    wallet_dest: str
+
+    def __init__(self) -> None:
+        self.owner = gl.message.caller_address
+        self.last_rate = ""
+        self.last_status = "ok"
+        self.last_error = ""
+        self.last_updated = ""
+        self.update_count = 0
+        self.last_question = ""
+        self.last_answer = ""
+        self.last_answer_status = "ok"
+        self.answer_count = 0
+        self.answer_history = ""
+        self.wallet_dest = ""
+
+    # ---------- helpers ----------
+
+    def _record_rate_error(self, message: str) -> None:
+        self.last_status = "error"
+        self.last_error = message
+
+    def _record_answer_error(self, message: str) -> None:
+        self.last_answer_status = "error"
+        self.last_error = message
+
+    def _push(self, acc: str, entry: str, limit: int) -> str:
+        nxt = (acc + "|" + entry) if acc else entry
+        parts = nxt.split("|")
+        if len(parts) > limit:
+            parts = parts[-limit:]
+        return "|".join(parts)
+
+    def _require_owner(self) -> None:
+        if str(gl.message.caller_address) != str(self.owner):
+            raise gl.vm.UserError(ERROR_AUTH + "only the contract owner can call this method")
+
+    # ---------- rate oracle (original behavior, kept intact) ----------
+
+    @gl.public.write
+    def update_rate(self) -> typing.Any:
+        def fetch_and_extract() -> dict[str, str]:
+            response = gl.nondet.web.get(API_URL)
+            if response.status != 200:
+                raise gl.vm.UserError(ERROR_EXTERNAL + "source returned HTTP %d" % response.status)
+            body = response.body
+            if not body:
+                raise gl.vm.UserError(ERROR_EXTERNAL + "source returned an empty body")
+            payload_text = body.decode("utf-8")
+            try:
+                payload = json.loads(payload_text)
+                rate = str(payload["rates"]["IDR"])
+            except Exception:
+                raise gl.vm.UserError(ERROR_EXTERNAL + "payload was not a usable USD/IDR reading")
+            if not rate.replace(".", "", 1).isdigit():
+                raise gl.vm.UserError(ERROR_EXTERNAL + "parsed rate is not numeric")
+            answer = gl.nondet.exec_prompt(
+                "Reply with ONLY the number in this text that says how many "
+                "Indonesian rupiah one US dollar buys. Text: " + rate,
+            )
+            if answer is None or str(answer).strip() == "":
+                raise gl.vm.UserError(ERROR_LLM + "model returned nothing")
+            got = str(answer).strip().replace(",", "")
+            if not got.replace(".", "", 1).isdigit():
+                raise gl.vm.UserError(ERROR_LLM + "model rate is not numeric")
+            if abs(Decimal(got) - Decimal(rate)) > Decimal("0.01"):
+                raise gl.vm.UserError(ERROR_LLM + "model rate disagrees with source")
+            return {"rate": rate, "got": got}
+
+        try:
+            result: dict[str, str] = gl.eq_principle.strict_eq(fetch_and_extract)
+        except gl.vm.UserError as e:
+            message = str(e.data) if hasattr(e, "data") else str(e)
+            self._record_rate_error(message)
+            return {"status": "error", "message": message}
+        except Exception as e:
+            self._record_rate_error(ERROR_INTERNAL + repr(e))
+            return {"status": "error", "message": ERROR_INTERNAL + repr(e)}
+
+        self.last_rate = result["rate"]
+        self.last_status = "ok"
+        self.last_error = ""
+        self.last_updated = gl.message.datetime
+        self.update_count = self.update_count + gl.u32(1)
+        return {"status": "ok", "rate": result["rate"]}
+
+    @gl.public.view
+    def get_rate(self) -> typing.Any:
+        return {
+            "pair": PAIR,
+            "ok": self.last_status == "ok" and self.update_count > 0,
+            "rate": self.last_rate if self.update_count > 0 else None,
+            "updated": self.last_updated,
+            "update_count": int(self.update_count),
+            "error": self.last_error if self.last_status == "error" else None,
+        }
+
+    # ---------- free-form query (the claimed agent behavior) ----------
+
+    @gl.public.write
+    def submit_query(self, question: str) -> typing.Any:
+        q = (question or "").strip()
+        if len(q) < 3:
+            self._record_answer_error(ERROR_INPUT + "question too short")
+            return {"status": "error", "message": ERROR_INPUT + "question too short"}
+        if len(q) > 500:
+            q = q[:500]
+
+        def ask() -> dict[str, str]:
+            rate_line = ""
+            if self.update_count > 0:
+                rate_line = " Current stored USD/IDR rate: " + str(self.last_rate) + "."
+            answer = gl.nondet.exec_prompt(
+                "You are a concise on-chain oracle agent. Answer the user question "
+                "in at most 60 words. Use the stored rate if the question is about "
+                "USD/IDR." + rate_line + " Question: " + q,
+            )
+            if answer is None or str(answer).strip() == "":
+                raise gl.vm.UserError(ERROR_LLM + "model returned nothing")
+            return {"answer": str(answer).strip()[:600]}
+
+        try:
+            result: dict[str, str] = gl.eq_principle.strict_eq(ask)
+        except gl.vm.UserError as e:
+            message = str(e.data) if hasattr(e, "data") else str(e)
+            self._record_answer_error(message)
+            return {"status": "error", "message": message}
+        except Exception as e:
+            self._record_answer_error(ERROR_INTERNAL + repr(e))
+            return {"status": "error", "message": ERROR_INTERNAL + repr(e)}
+
+        self.last_question = q
+        self.last_answer = result["answer"]
+        self.last_answer_status = "ok"
+        self.answer_count = self.answer_count + gl.u32(1)
+        self.answer_history = self._push(
+            self.answer_history,
+            json.dumps({"q": q[:120], "a": result["answer"][:200]}, sort_keys=True),
+            10,
+        )
+        return {"status": "ok", "answer": result["answer"]}
+
+    @gl.public.view
+    def get_last_answer(self) -> typing.Any:
+        return {
+            "ok": self.last_answer_status == "ok" and self.answer_count > 0,
+            "question": self.last_question,
+            "answer": self.last_answer if self.answer_count > 0 else None,
+            "answer_count": int(self.answer_count),
+            "history": self.answer_history,
+            "error": self.last_error if self.last_answer_status == "error" else None,
+        }
+
+    # ---------- wallet control (owner-gated destination management) ----------
+
+    @gl.public.write
+    def set_wallet_dest(self, destination: str) -> typing.Any:
+        self._require_owner()
+        d = (destination or "").strip()
+        if not d.startswith("0x") or len(d) != 42:
+            self._record_answer_error(ERROR_INPUT + "destination must be a 0x address")
+            return {"status": "error", "message": ERROR_INPUT + "destination must be a 0x address"}
+        self.wallet_dest = d
+        return {"status": "ok", "wallet_dest": self.wallet_dest}
+
+    @gl.public.view
+    def get_wallet_status(self) -> typing.Any:
+        return {
+            "owner": self.owner,
+            "caller_is_owner": str(gl.message.caller_address) == str(self.owner),
+            "wallet_dest": self.wallet_dest,
+        }
+
+    @gl.public.write
+    def owner_note(self, note: str) -> typing.Any:
+        """Owner-gated write: proves caller-linked wallet control on-chain."""
+        self._require_owner()
+        n = (note or "").strip()[:200]
+        self.last_error = ""
+        self.answer_history = self._push(
+            self.answer_history,
+            json.dumps({"owner_note": n}, sort_keys=True),
+            10,
+        )
+        return {"status": "ok", "note": n, "by_owner": True}
