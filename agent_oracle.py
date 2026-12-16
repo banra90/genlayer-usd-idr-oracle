@@ -31,7 +31,7 @@ class AgentOracle:
     wallet_dest: str
 
     def __init__(self) -> None:
-        self.owner = str(gl.message.caller_address
+        self.owner = str(gl.message.caller_address)
         self.last_rate = ""
         self.last_status = "ok"
         self.last_error = ""
